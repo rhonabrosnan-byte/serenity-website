@@ -239,6 +239,11 @@
     .three.four{grid-template-columns:repeat(4,1fr)}
     .three.four > div{padding:48px 28px}
     @media (max-width:900px){.three.four{grid-template-columns:1fr 1fr}.three.four > div:nth-child(3){border-left:none}}
+    <style>
+    .three.four{grid-template-columns:repeat(4,1fr)}
+    .three.four > div{padding:48px 28px;display:flex;flex-direction:column;align-items:center}
+    .three.four > div .btn{margin-top:auto}
+    @media (max-width:900px){.three.four{grid-template-columns:1fr 1fr}.three.four > div:nth-child(3){border-left:none}}
   </style>
   <div class="three four white ruled">
     <div><h3>Our Philosophy</h3><p>Every person still has much to give and much to enjoy. We build each day around connection, purpose and joy.</p><a class="btn" href="#about">Read more</a></div>
@@ -246,13 +251,6 @@
     <div><h3>Financial Aid</h3><p>Scholarships help make sure cost is never the reason a family goes without.</p><a class="btn" href="#fees">Read more</a></div>
     <div><h3>Come Visit Us</h3><p>We want to make sure Serenity is the place for you.</p><a class="btn" href="#apply">Read more</a></div>
   </div>
-  <div class="facts cream">
-    <div><span class="lbl">Location</span>St. Andrew's Lutheran Church</div>
-    <div><span class="lbl">Hours</span>Schedule coming soon</div>
-    <div><span class="lbl">Who we serve</span>Early to middle stage memory loss</div>
-    <div><span class="lbl">Status</span>Nonprofit 501(c)(3)</span></div>
-  </div>
-
   <div class="split white">
     <div class="photo">Photo · main room with paintings of town buildings</div>
     <div class="t">
